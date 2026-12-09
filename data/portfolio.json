@@ -1,0 +1,106 @@
+{
+  "profile": {
+    "name": "Adhish Vigneshwer",
+    "title": "Software Developer | Full Stack Developer | AR & AI Enthusiast",
+    "heroHeading": "Hi, I'm Adhish Vigneshwer.",
+    "heroSubtitle": "Building Intelligent Solutions Through Code and Innovation.",
+    "heroIntro": "I'm a Computer Science Engineering student passionate about software development, emerging technologies, and solving real-world problems through innovative applications.",
+    "location": "Chennai, Tamil Nadu, India",
+    "githubUrl": "https://github.com/adhishvigneshwer-cyber",
+    "linkedinUrl": "",
+    "emailPlaceholder": "your.email@example.com",
+    "phonePlaceholder": "+91 XXXXX XXXXX",
+    "resumePdfPath": "/assets/resume/Adhish_Vigneshwer_Resume.pdf",
+    "education": [
+      {
+        "degree": "B.E. Computer Science and Engineering",
+        "institution": "Sathyabama Institute of Science and Technology",
+        "graduationYear": "2028",
+        "cgpa": "7.59",
+        "location": "Chennai, Tamil Nadu, India"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "slug": "noiseguard-dashboard",
+      "title": "NoiseGuard Dashboard",
+      "category": "IoT and Embedded Systems",
+      "summary": "Environmental noise-monitoring system with configurable decibel thresholds, duration-based detection, and Telegram alerts.",
+      "description": "An intelligent environmental noise-monitoring system designed to measure sound levels and identify prolonged noise pollution. The system uses configurable decibel thresholds and duration-based detection to reduce false alerts and provide timely notifications.",
+      "technologies": [
+        "ESP32",
+        "INMP441 Microphone",
+        "IoT",
+        "Telegram Bot",
+        "Python"
+      ],
+      "features": [
+        "Real-time noise monitoring.",
+        "Decibel threshold configuration.",
+        "Duration-based noise detection.",
+        "Telegram notifications.",
+        "Environmental noise tracking."
+      ],
+      "github_url": "https://github.com/adhishvigneshwer-cyber",
+      "live_url": null,
+      "image_url": "/assets/images/noiseguard-preview.svg",
+      "featured": true,
+      "display_order": 1
+    },
+    {
+      "id": 2,
+      "slug": "furnishing-ar",
+      "title": "FurnishingAR",
+      "category": "Augmented Reality Application",
+      "summary": "Smartphone AR home design system for visualizing and arranging virtual 3D furniture in real-world rooms.",
+      "description": "An Augmented Reality Home Design System that allows users to visualize and arrange virtual furniture in real-world environments using smartphone AR technology.",
+      "technologies": [
+        "Unity",
+        "AR Foundation",
+        "Android",
+        "3D Modelling"
+      ],
+      "features": [
+        "Real-world furniture placement.",
+        "Interactive 3D furniture visualization.",
+        "AR-based room visualization.",
+        "Real-time object positioning."
+      ],
+      "github_url": "https://github.com/adhishvigneshwer-cyber",
+      "live_url": null,
+      "image_url": "/assets/images/furnishingar-preview.svg",
+      "featured": true,
+      "display_order": 2
+    }
+  ],
+  "internships": [
+    {
+      "id": 1,
+      "organization": "Thiranex EduTech LLP",
+      "position": "Full Stack Development Intern",
+      "duration": "December 2026 – January 2027",
+      "domain": "Full Stack Development",
+      "description": "Full Stack Development internship focused on building responsive web interfaces, backend APIs, and database-driven application features.",
+      "responsibilities": [
+        "Developing responsive frontend interfaces using HTML, CSS, JavaScript, and React.",
+        "Building and integrating backend RESTful endpoints with Node.js and databases.",
+        "Collaborating on end-to-end feature implementation, testing, and version control using Git and GitHub."
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "SQL",
+        "MongoDB",
+        "Git"
+      ],
+      "certificate_url": null,
+      "display_order": 1
+    }
+  ],
+  "certifications": []
+}
